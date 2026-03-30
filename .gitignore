@@ -1,0 +1,62 @@
+# =========================
+# HPC / SCENIC+ outputs
+# =========================
+outs/
+outs_TP/
+output/
+cache/
+tmp/
+ray_spill/
+logs/
+
+# =========================
+# Large biological data
+# =========================
+data/
+blacklists/
+
+# =========================
+# Binary / external tools
+# =========================
+Mallet-202108/
+Mallet-202108-bin.tar.gz
+
+# =========================
+# Large file types
+# =========================
+*.h5ad
+*.pkl
+*.bed
+*.bam
+*.tsv
+*.csv
+*.mtx
+*.loom
+
+# =========================
+# Jupyter checkpoints
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Environment / system
+# =========================
+*.conda
+*.env
+
+# =========================
+# Temporary / misc
+# =========================
+*.log
+*.tmp
+.DS_Store
+
+# Snakemake
+.snakemake/
+
+# hidden macOS junk
+._*
+.DS_Store
+
+# local caches / databases
+.pybiomart.sqlite
